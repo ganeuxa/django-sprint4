@@ -150,3 +150,8 @@ media/
 
 sent_emails/
 
+
+media/
+sent_emails/
+*.sqlite3
+__pycache__/
